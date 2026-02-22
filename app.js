@@ -102,6 +102,13 @@
 // console.log("S - ", res);
 // ============================================================
 
+// 10) To‘g‘ri to‘rtburchak perimetri
+// a va b berilgan. Perimetrni toping.
+
+// let a = +prompt("Enter a:");
+// console.log(4 * a);
+// ============================================================
+
 // 11) To‘g‘ri to‘rtburchak yuzasi
 // a va b berilgan. Yuzasini toping.
 
@@ -111,6 +118,17 @@
 // let res = num1 * num2;
 // console.log("S - ", res);
 // ============================================================
+
+// 12) Tezlikni topish
+// Masofa va vaqt berilgan. Tezlikni toping.
+
+// s/t
+
+let s = +prompt("Enter S:");
+let t = +prompt("Enter time:");
+
+let res = s / t;
+console.log(res);
 
 // 13) Vaqtni topish
 // Masofa va tezlik berilgan. Vaqtni toping.
